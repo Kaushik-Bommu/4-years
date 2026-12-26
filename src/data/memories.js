@@ -71,14 +71,15 @@ export const MEMORIES = [
     tape: 'top',
     side: 'india',
     letter: {
-      greeting: 'My love,',
+      greeting: 'Kanna,',
       body: [
-        'I still remember the exact quiet of that room — the warm hum of the desk lamp, a cup of chai slowly going cold, and your voice making the entire screen feel smaller than a heartbeat.',
-        'We had promised each other twenty minutes. Somehow the clock kept slipping forward while we talked about everything and nothing at all. That night taught me my favorite lesson about us: distance disappears the second you start laughing.',
-        'I keep replaying that soft warmth whenever the nights stretch too long. You turned a small glowing rectangle into my favorite window in the world.',
+        'You waiting every single day at 10pm, which is my 11:30pm just so that thisss stupid idiot gets free and will be able to text youu...!!! Kanna i really am lucky to get you, a person who can wait for me no matter what the situation is without ever complaining about it. I get busy sometimes and I text extremely late, but you are always there waiting for me 🥺',
+        'I am just sooo sooo lucky to get someone like you', 
+        'There were times when even after waiting soo muchh, I just go to sleep without even telling you, not cuz I dont want to but just because I am an idiot who just sleeps without even realising. The patience you have to deal with me is something that is commendable',
+        'For alll the longgg nights, nights filled with fights, tears, long rantss, waiting for that one text and sleeping on calls that continued for 4 years, to have something like that with someone soo special, i truly am veryyyy happyy lucky and grateful kannaa',
       ],
       closing: 'Forever listening,',
-      signature: 'Yours, always',
+      signature: 'Happy 4 year anniversary kannaluu❤️',
     },
   },
   {
