@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Little Universe — Two Countries. One Story.</title>
+    <meta
+      name="description"
+      content="An intimate digital scrapbook celebrating four years across India and Georgia."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=La+Belle+Aurore&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-ivory text-sepia-ink antialiased selection:bg-blush-soft selection:text-sepia-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // If opened with a static server like VS Code Live Server (port 5500)
+      // instead of `npm run dev`, /src/main.jsx won't execute because browsers
+      // don't compile JSX natively. Automatically forward to the built ./dist/.
+      (function () {
+        const isAlreadyDist = /\/dist(\/|$)/.test(window.location.pathname);
+        if (isAlreadyDist) return;
+        const script = document.querySelector('script[src="/src/main.jsx"]');
+        if (!script) return;
+        setTimeout(function () {
+          const root = document.getElementById('root');
+          if (root && root.children.length === 0) {
+            fetch('./dist/index.html', { method: 'HEAD' })
+              .then(function (res) {
+                if (res.ok) {
+                  window.location.replace('./dist/index.html');
+                }
+              })
+              .catch(function () {});
+          }
+        }, 120);
+      })();
+    </script>
+  </body>
+</html>

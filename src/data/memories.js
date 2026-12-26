@@ -1,0 +1,268 @@
+/**
+ * ============================================================================
+ *  OUR LITTLE UNIVERSE — Memories & Letters Data
+ * ============================================================================
+ *  Replace any placeholder photo inside `/public/photos/` with your own photo
+ *  (keep the same filename or update `image` below), then personalize the
+ *  titles, dates, captions, and heartfelt letters for her.
+ */
+
+export const SITE_COPY = {
+  intro: {
+    greeting: 'Hey, you.',
+    line: 'I made a little world out of our memories. Come explore it.',
+    cta: 'Open our little world',
+  },
+  hero: {
+    eyebrow: 'Somewhere between India and Georgia...',
+    title: 'Our Little Universe',
+    subtitle: 'Different countries. Different skies. One heart, always.',
+    concept: 'Two Countries. One Story.',
+  },
+  mapLabels: {
+    left: {
+      name: 'India',
+      city: 'New Delhi',
+      coords: '28.6° N · 77.2° E',
+    },
+    right: {
+      name: 'Georgia',
+      city: 'Tbilisi',
+      coords: '41.7° N · 44.8° E',
+    },
+    distanceNote: 'Four years · ~3,700 km · One thread',
+  },
+  closing: {
+    eyebrow: 'A Final Note',
+    date: 'Four Years of Us',
+    salutation: 'My dearest,',
+    paragraphs: [
+      'People sometimes ask how two people can build a home across two countries, two clocks, and thousands of quiet miles of sky. If only they knew what I know — that home stopped being a place on a map the very moment you became mine.',
+      'Four years of waiting for your name to light up my screen, of saving small stories just to tell you first, of carrying Georgia in one corner of my chest and India in the other. Every ordinary morning felt softer because somewhere beyond the horizon, you were waking up under the same sun.',
+      'Thank you for choosing me through the time zones, the static on late calls, and the long stretches between hellos. Thank you for turning distance into proof that love doesn’t need proximity to feel permanent.',
+      'One day soon, the dotted line between these two maps won’t be a distance anymore. Until then, keep this little world close whenever you miss me — because every memory inside it leads right back to you.',
+    ],
+    signOff: 'Always yours,',
+    signature: 'Me, from across the sky',
+    postscript: 'P.S. Look up tonight. I’ll be looking at the same moon.',
+  },
+};
+
+/**
+ * Each memory drives both its Polaroid card in the scrapbook collage
+ * and the expanded photo + handwritten letter view when clicked.
+ *
+ * `orientation`: 'landscape' | 'portrait' | 'square'
+ * `rotation`: subtle resting tilt angle in degrees
+ * `tape`: 'none' | 'top' | 'left' | 'right' | 'blush'
+ * `columnGroup`: helps position the card artistically on desktop over the map
+ */
+export const MEMORIES = [
+  {
+    id: 'late-night-call',
+    title: 'The Call That Never Ended',
+    date: 'December 2022',
+    location: 'India — Georgia',
+    caption: '1:30 AM here, 12:00 AM there, and neither of us wanted to hang up.',
+    image: './photos/01-late-night-call.jpg',
+    orientation: 'landscape',
+    rotation: -2.8,
+    size: 'lg',
+    tape: 'top',
+    side: 'india',
+    letter: {
+      greeting: 'My love,',
+      body: [
+        'I still remember the exact quiet of that room — the warm hum of the desk lamp, a cup of chai slowly going cold, and your voice making the entire screen feel smaller than a heartbeat.',
+        'We had promised each other twenty minutes. Somehow the clock kept slipping forward while we talked about everything and nothing at all. That night taught me my favorite lesson about us: distance disappears the second you start laughing.',
+        'I keep replaying that soft warmth whenever the nights stretch too long. You turned a small glowing rectangle into my favorite window in the world.',
+      ],
+      closing: 'Forever listening,',
+      signature: 'Yours, always',
+    },
+  },
+  {
+    id: 'tbilisi-morning',
+    title: 'Morning Light in Old Tbilisi',
+    date: 'March 2023',
+    location: 'Tbilisi, Georgia',
+    caption: 'The carved balconies you sent me before your day began.',
+    image: './photos/02-tbilisi-morning.jpg',
+    orientation: 'portrait',
+    rotation: 2.4,
+    size: 'md',
+    tape: 'blush',
+    side: 'georgia',
+    letter: {
+      greeting: 'Sweetest,',
+      body: [
+        'You always notice the quietest beauty — the way sunlight catches old carved wood, how a white curtain breathes in the morning wind, how Tbilisi wakes up softly beneath terracotta roofs.',
+        'I’ve never walked those streets with my own shoes yet, but through your photographs and your voice notes, I already know every corner by heart.',
+        'One morning, we won’t have to send pictures of the sunrise anymore. I’ll simply pour two cups, step out onto that balcony beside you, and watch the whole city turn gold together.',
+      ],
+      closing: 'Saving mornings for us,',
+      signature: 'With all my heart',
+    },
+  },
+  {
+    id: 'monsoon-chai',
+    title: 'Monsoon Rain & Two Cups',
+    date: 'July 2023',
+    location: 'India',
+    caption: 'Rain on the glass, wishing the second cup were yours.',
+    image: './photos/03-monsoon-chai.jpg',
+    orientation: 'landscape',
+    rotation: 1.9,
+    size: 'md',
+    tape: 'left',
+    side: 'india',
+    letter: {
+      greeting: 'Dearest,',
+      body: [
+        'Every time the monsoon arrives here, my very first instinct is to hold the phone closer to the window so you can hear how heavily it falls on the leaves.',
+        'There’s something unreasonably tender about pouring tea when it rains and imagining you sitting across from me with an open book, knees tucked up, smiling at a page you can’t wait to read aloud.',
+        'I’ve decided that rainstorms belong to us. Until I can hand you a warm cup myself, know that half of every quiet evening here already belongs to you.',
+      ],
+      closing: 'Warmly, always,',
+      signature: 'Your person in India',
+    },
+  },
+  {
+    id: 'letters-kept',
+    title: 'Things I Never Sent Fast Enough',
+    date: 'October 2023',
+    location: 'Between Both Worlds',
+    caption: 'Every paragraph kept safe until it sounded enough like you.',
+    image: './photos/04-letters-kept.jpg',
+    orientation: 'square',
+    rotation: -1.6,
+    size: 'lg',
+    tape: 'top',
+    side: 'bridge',
+    letter: {
+      greeting: 'My darling,',
+      body: [
+        'I have a quiet habit of writing things down for you even when I know we’ll speak in an hour. Small lines. Things that reminded me of your laugh. Sentences I wanted to fold gently and leave in your pocket.',
+        'Loving you from afar has made me more patient with words. When you can’t reach out and hold someone’s hand, a sentence becomes the closest thing to touching their shoulder and saying, “I’m right here.”',
+        'If I ever tied every note I wrote for you in one ribbon, it would be tall enough to bridge the sky from my desk straight to your door.',
+      ],
+      closing: 'Sealed with every thought,',
+      signature: 'Always writing to you',
+    },
+  },
+  {
+    id: 'same-sky',
+    title: 'Under the Same Evening Sky',
+    date: 'January 2024',
+    location: '3,700 km Apart',
+    caption: 'Proof that even when the clocks disagree, the moon stays ours.',
+    image: './photos/05-same-sky.jpg',
+    orientation: 'landscape',
+    rotation: -2.2,
+    size: 'md',
+    tape: 'right',
+    side: 'bridge',
+    letter: {
+      greeting: 'Hey, my love,',
+      body: [
+        'There’s a small stretch of evening when the sky softens into blush and cream over both our roofs. Whenever I catch that exact color, I stop whatever I’m doing and just stand still for a minute.',
+        'It comforts me more than I can explain to know that the very same crescent moon drifts from my window toward yours. It is the oldest, simplest promise we have.',
+        'Whenever distance feels heavy, step outside and look straight up. I’m probably standing beneath the exact same patch of dusk, thinking fondly of you.',
+      ],
+      closing: 'Under the same moon,',
+      signature: 'Always yours',
+    },
+  },
+  {
+    id: 'caucasus-mist',
+    title: 'Roads Toward Your Mountains',
+    date: 'May 2024',
+    location: 'Caucasus, Georgia',
+    caption: 'Soft fog over the hills I dream of driving through with you.',
+    image: './photos/08-caucasus-mist.jpg',
+    orientation: 'portrait',
+    rotation: 2.9,
+    size: 'md',
+    tape: 'blush',
+    side: 'georgia',
+    letter: {
+      greeting: 'My love,',
+      body: [
+        'Whenever you tell me about the mountains in Georgia, your whole voice lights up — softer, steadier, somehow wider. I love hearing how proud and peaceful they make you feel.',
+        'I picture us on a quiet winding road early in the morning, windows down just enough for the cool air to come through, soft music playing while clouds drift lazily along the valleys.',
+        'No rush, no countdown timer, no boarding pass tucked into a bag. Just miles of calm road and your hand resting near mine.',
+      ],
+      closing: 'Counting down to that drive,',
+      signature: 'Yours completely',
+    },
+  },
+  {
+    id: 'above-the-clouds',
+    title: 'Somewhere Above the Clouds',
+    date: 'September 2024',
+    location: 'In Between',
+    caption: 'Every flight feels shorter when it’s taking me closer to you.',
+    image: './photos/06-above-the-clouds.jpg',
+    orientation: 'portrait',
+    rotation: -3.1,
+    size: 'md',
+    tape: 'left',
+    side: 'bridge',
+    letter: {
+      greeting: 'My dearest,',
+      body: [
+        'I used to dislike long flights — the endless hours, the tiny windows, the hum of engines in the dark. Then loving you changed what the sky meant to me.',
+        'Now every border crossed and every cloud glowing amber at sunset feels like the quiet prelude to hearing your voice without any delay, without any screen, without a single kilometer left between us.',
+        'The world looks impossibly calm from up there — almost as calm as I feel the second I think of coming home to you.',
+      ],
+      closing: 'Chasing the horizon to you,',
+      signature: 'Always on my way',
+    },
+  },
+  {
+    id: 'table-for-two',
+    title: 'The Table Waiting for Us',
+    date: 'November 2025',
+    location: 'Anywhere With You',
+    caption: 'A candle, two warm cups, and nowhere else we need to be.',
+    image: './photos/07-table-for-two.jpg',
+    orientation: 'square',
+    rotation: 2.1,
+    size: 'md',
+    tape: 'top',
+    side: 'georgia',
+    letter: {
+      greeting: 'Sweetheart,',
+      body: [
+        'Funny how small the things I dream about most really are. Not grand gestures or crowded places — just a corner wooden table, a single candle flickering against plaster walls, and two coffees cooling slowly because we’re too busy smiling.',
+        'I want to learn how you take your coffee in person, which seat near the window you always pick, and how your fingers curl around a warm ceramic mug.',
+        'Every year we wait makes that ordinary afternoon feel a little more sacred. And when it finally arrives, I promise I’ll never take a single minute of it for granted.',
+      ],
+      closing: 'Keeping the seat beside me,',
+      signature: 'Endlessly yours',
+    },
+  },
+  {
+    id: 'waiting-suitcases',
+    title: 'Year Four & Still Choosing You',
+    date: 'December 2026',
+    location: 'India & Georgia',
+    caption: 'Four years packed lightly — because the best part is still ahead.',
+    image: './photos/09-waiting-suitcases.jpg',
+    orientation: 'square',
+    rotation: -1.8,
+    size: 'md',
+    tape: 'blush',
+    side: 'india',
+    letter: {
+      greeting: 'My love,',
+      body: [
+        'Four years. When I say it out loud, it still amazes me how gently and surely we built this — patiently, faithfully, across two whole countries.',
+        'If anyone asked me whether I would choose all the time zones, the long airport goodbyes, and the endless waiting again just to end up with you, my answer wouldn’t take half a second. Yes. Every single time.',
+        'Thank you for four unforgettable years of grace, laughter, and quiet devotion. Pack light for what’s next — our favorite chapter hasn’t even started yet.',
+      ],
+      closing: 'Happy Anniversary, my love.',
+      signature: 'Forever yours',
+    },
+  },
+];
