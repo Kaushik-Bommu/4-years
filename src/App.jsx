@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import { IntroGate } from './components/IntroGate';
 import { VintageMapBackground } from './components/VintageMapBackground';
@@ -26,6 +26,12 @@ const OFFSET_CLASSES = [
 export default function App() {
   const [entered, setEntered] = useState(false);
   const [selectedId, setSelectedId] = useState(null);
+  const musicRef = useRef(null);
+
+  const handleEnter = useCallback(() => {
+    musicRef.current?.play();
+    setEntered(true);
+  }, []);
 
   // Prevent background scrolling while the opening gate is displayed
   useEffect(() => {
@@ -58,7 +64,7 @@ export default function App() {
     <LayoutGroup>
       <div className="relative min-h-screen w-full overflow-x-clip bg-ivory text-sepia-ink">
         <AnimatePresence>
-          {!entered && <IntroGate onEnter={() => setEntered(true)} />}
+          {!entered && <IntroGate onEnter={handleEnter} />}
         </AnimatePresence>
 
         {/* Vintage illustrated India (left) & Georgia (right) maps + glowing connecting arc */}
@@ -172,7 +178,7 @@ export default function App() {
         />
 
         {/* Ambient Music Play / Pause Control */}
-        {entered && <MusicPlayer />}
+        <MusicPlayer ref={musicRef} visible={entered} />
       </div>
     </LayoutGroup>
   );
