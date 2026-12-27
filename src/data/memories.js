@@ -131,10 +131,10 @@ export const MEMORIES = [
   },
   {
     id: 'letters-kept',
-    title: 'Things I Never Sent Fast Enough',
-    date: 'October 2023',
+    title: 'The time that passed too quick...',
+    date: 'December 2022',
     location: 'Between Both Worlds',
-    caption: 'Every paragraph kept safe until it sounded enough like you.',
+    caption: 'The best phase of our relationship!!',
     image: './photos/04-letters-kept.jpg',
     orientation: 'square',
     rotation: -1.6,
@@ -142,14 +142,12 @@ export const MEMORIES = [
     tape: 'top',
     side: 'bridge',
     letter: {
-      greeting: 'My darling,',
+      greeting: 'Ganggg,',
       body: [
-        'I have a quiet habit of writing things down for you even when I know we’ll speak in an hour. Small lines. Things that reminded me of your laugh. Sentences I wanted to fold gently and leave in your pocket.',
-        'Loving you from afar has made me more patient with words. When you can’t reach out and hold someone’s hand, a sentence becomes the closest thing to touching their shoulder and saying, “I’m right here.”',
-        'If I ever tied every note I wrote for you in one ribbon, it would be tall enough to bridge the sky from my desk straight to your door.',
+        'Our inter life probably had to be the besttttt part in the 4 years of our relationship. Everysingle day excited to come to college(which I never thought I would be), just so that I can meet you, see you, talk to you, hug you and kiss you. One of the most special things in college was those everyday lunch talks we have in the corridor. at the start of the day as soon as I enter the college I would be searching for you, to check if you had come before, and then finally being able to see that beautiful smile, the smile that would bring this huggeeee happiness in me. After that, when the classes start, I would be waiting for when the lunch time would come so that I could meet you as soon as possible, and then when the time did come I would come to meet you and all my friends would be teasing me. That 6 months in college with you was genuinely life changing for me, there is justtt one small wish, if only that 6 months was more than just the 6...',
       ],
-      closing: 'Sealed with every thought,',
-      signature: 'Always writing to you',
+      closing: 'To my gang💗',
+      signature: 'Happy 4 year anniversary kannaluu ❤️',
     },
   },
   {
