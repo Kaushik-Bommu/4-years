@@ -35,12 +35,12 @@ export const SITE_COPY = {
   closing: {
     eyebrow: 'A Final Note',
     date: 'Four Years of Us',
-    salutation: 'My dearest,',
+    salutation: 'Finally,',
     paragraphs: [
-      'People sometimes ask how two people can build a home across two countries, two clocks, and thousands of quiet miles of sky. If only they knew what I know — that home stopped being a place on a map the very moment you became mine.',
-      'Four years of waiting for your name to light up my screen, of saving small stories just to tell you first, of carrying Georgia in one corner of my chest and India in the other. Every ordinary morning felt softer because somewhere beyond the horizon, you were waking up under the same sun.',
-      'Thank you for choosing me through the time zones, the static on late calls, and the long stretches between hellos. Thank you for turning distance into proof that love doesn’t need proximity to feel permanent.',
-      'One day soon, the dotted line between these two maps won’t be a distance anymore. Until then, keep this little world close whenever you miss me — because every memory inside it leads right back to you.',
+      'It has been 4, 4 whole yesssssss for our relationship, 4 years of love, 4 years of happiness, 4 years of sorrow, 4 years of smiling, 4 years of laughing, 4 years of crying, 4 years of fighting, 4 years of you scolding me, 4 years of me irritating you, 4 years of me teasing you for your height, 4 years of video calls, 4 years of night calls where you talk and I text, 4 years of calls where I talk and you text, 4 years of pain, 4 years of struggle, 4 years of non stop blabbering from both of us, 4 years of fear of losing eachother, 4 years of my stupidity, 4 years of sharing our feelings, 4 years filled with a rollercoaster of emotions and 4 years and probably even more of waiting for that one day when we both can finnally be together forever....',
+      'I am veryy sorry, grateful, lucky to have you in my life kanna, and I am genuinely surprised that you have handled and lasted these 4 years with me in this struggling relationship. But I am happy that you were there for me in every part of it, without every leaving my side.',
+      'I love you soooooooooooooo soooooooooooooo muchhhhhhhhhhhh myyyyy chotuuuuuuuuu saaaaaaaaaaaaa babbyyyy girlllllllll ❤️',
+      'Happy 4 year anniversary kannaluu ❤️',
     ],
     signOff: 'Always yours,',
     signature: 'Me, from across the sky',
