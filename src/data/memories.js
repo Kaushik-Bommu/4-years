@@ -30,7 +30,7 @@ export const SITE_COPY = {
       city: 'Tbilisi',
       coords: '41.7° N · 44.8° E',
     },
-    distanceNote: 'Four years · ~3,700 km · One thread',
+    distanceNote: 'Four years · ~4,196 km · One thread',
   },
   closing: {
     eyebrow: 'A Final Note',
@@ -87,7 +87,7 @@ export const MEMORIES = [
     title: 'Morning Light in Old Tbilisi',
     date: 'March 2023',
     location: 'Tbilisi, Georgia',
-    caption: 'The carved balconies you sent me before your day began.',
+    caption: 'The one thing that helped our relationship, The Video Calls',
     image: './photos/02-tbilisi-morning.jpg',
     orientation: 'portrait',
     rotation: 2.4,
@@ -97,12 +97,13 @@ export const MEMORIES = [
     letter: {
       greeting: 'Sweetest,',
       body: [
-        'You always notice the quietest beauty — the way sunlight catches old carved wood, how a white curtain breathes in the morning wind, how Tbilisi wakes up softly beneath terracotta roofs.',
-        'I’ve never walked those streets with my own shoes yet, but through your photographs and your voice notes, I already know every corner by heart.',
-        'One morning, we won’t have to send pictures of the sunrise anymore. I’ll simply pour two cups, step out onto that balcony beside you, and watch the whole city turn gold together.',
+        'In these 4 years I dont think we can even count the number of times we have spoken to each other on video calls...',
+        'To be able to atleast seee you in this distance, to be able to see your smile, see you laugh, see your anger, see your nakhre, see the kid in you, see you get sad, see you cry, see you ranting about everything happening in your University, your life in Georgia and even about your family when you were in India',
+        'Back when you were in India the idea of video call was sooo farfetched, but now that you have gone to Georgia it is possible whenever we can(but now the problem is from my side 🥲), sooo this increased distance did also bring us manyyy Goodd thingssss...!!!!!',
+        'The happiness that sprouts in me every single time you turn on your camera and show me that smile of yours is something that is very genuine and something that I always wish to experience, video calls is just one of the things that is kept us close even tho the boundaries have split us apart',
       ],
-      closing: 'Saving mornings for us,',
-      signature: 'With all my heart',
+      closing: '',
+      signature: 'Happy 4 year anniversary kannaluu❤️',
     },
   },
   {
