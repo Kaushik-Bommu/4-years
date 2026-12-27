@@ -225,7 +225,7 @@ export const MEMORIES = [
     date: '27 July 2025',
     location: 'The Forest Arabian Mandi',
     caption: '30 months into our relationship, and we finally had our first date.',
-    image: './photos/eight.jpg',
+    image: './photos/eight.jpeg',
     orientation: 'square',
     rotation: 2.1,
     size: 'md',
